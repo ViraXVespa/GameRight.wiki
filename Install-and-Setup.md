@@ -44,17 +44,20 @@ on this path needs a Godot binary or an engine install.
 ## Setup: the deps gate
 
 The tools shell out to external programs (ffmpeg, Godot,
-Tesseract, and friends), declared once in the repo's
-`deps.toml`. Setup is finished when the gate says so:
+Tesseract, and friends). Each toolset declares its own deps in
+a manifest bundled in its package, and the gate aggregates
+only the toolsets you actually installed. Setup is finished
+when the gate says so:
 
 ```bash
 gameright prove deps
 ```
 
 It prints one line per declared dep — found, or MISSING with
-how to get it. Honesty note: the manifest is a single repo-wide
-declaration today, so on the generic-only path read it as a
-full-machine checklist.
+how to get it. On a generic-only install the gate's universe is
+just the generic toolsets' deps (verified: `checked=7`, with no
+Godot anywhere in it); a full install checks all of them
+(`checked=12`).
 
 ## Full detail in the repo
 

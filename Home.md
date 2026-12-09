@@ -24,8 +24,10 @@ together, from PyPI.
   not in old chat sessions.
 - Any project, on any engine: six of the toolsets are generic
   and engine-free. The Godot toolsets are first-class but
-  optional. (Portability is by structure today; a worked
-  non-WDB proof project is in progress.)
+  optional. (Portability is proved, not just structural: a
+  worked non-WDB project — attrs, adopted end-to-end from the
+  published packages and docs alone — is on record in the
+  repo's docs/non-godot.md.)
 
 ## Install
 
