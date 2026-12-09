@@ -1,0 +1,1 @@
+GameRight wiki — full content is being published from the repo's marketing pass.
