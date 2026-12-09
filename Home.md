@@ -1,1 +1,60 @@
-GameRight wiki — full content is being published from the repo's marketing pass.
+# GameRight
+
+**A lightweight structure/harness for agentic project organization.**
+
+GameRight is a portable agent coding harness for game
+development. At its head is a **design-doc system**: a project's
+routes, code map, tunables, tasks, and roadmap live in the
+project itself, in documents both people and agents can read and
+maintain — so what a project knows doesn't evaporate between
+agent sessions. Around that system sit the supporting toolsets:
+short-output lookup, proof and evidence commands, and media and
+image work, all behind one modular CLI (`gameright`, alias
+`gr`) with a generated MCP surface.
+
+Every command is defined once, in its toolset; the CLI parser,
+the MCP tool list, and the command catalog are all generated
+from those definitions. Toolsets install one at a time or all
+together, from PyPI.
+
+## Who it's for
+
+- People developing video games with AI agents, who want the
+  project's knowledge, checks, and evidence in the project —
+  not in old chat sessions.
+- Any project, on any engine: six of the toolsets are generic
+  and engine-free. The Godot toolsets are first-class but
+  optional. (Portability is by structure today; a worked
+  non-WDB proof project is in progress.)
+
+## Install
+
+```bash
+pip install gameright          # everything, incl. the Godot toolsets
+pip install gameright-look gameright-prove gameright-doc \
+            gameright-media gameright-img
+                               # generic toolsets only — the portable path
+```
+
+Requires Python 3.11+ (CI-tested on 3.12). The Godot toolsets
+target Godot 4. Full details: [[Install and Setup]].
+
+## Where to start
+
+- [[Install and Setup]] — install shapes, the deps gate, the
+  non-Godot path.
+- [[Concepts]] — the registry and define-once generation, the
+  design-doc system, and the proof/evidence model.
+- [[Toolsets]] — the nine distributions and what each is for.
+- The repo's docs: https://github.com/ViraXVespa/GameRight/tree/main/docs
+  and the generated command catalog:
+  https://github.com/ViraXVespa/GameRight/blob/main/generated/catalog.md
+
+## The family
+
+GameRight is one of three projects developed in tandem, all of
+them being built with AI agents, in the open:
+[WhatDwellsBelow](https://github.com/ViraXVespa/WhatDwellsBelow),
+the game GameRight grew out of and its worked example, and
+[DepthDriver](https://github.com/ViraXVespa/DepthDriver), the
+local content pipeline the game's art and data are made with.
