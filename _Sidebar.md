@@ -4,6 +4,7 @@
 - [[Install and Setup]]
 - [[Concepts]]
 - [[Toolsets]]
+- [[Credits]]
 
 **In the repo**
 
