@@ -17,6 +17,13 @@ the MCP tool list, and the command catalog are all generated
 from those definitions. Toolsets install one at a time or all
 together, from PyPI.
 
+The tools share one discipline: bounded commands returning
+summaries instead of dumps, each run ending in one
+machine-readable RESULT line; refusals that name their reason
+rather than improvise a fallback; bypasses recorded as labelled
+confessions — a baseline raise carrying its reason and issue, a
+failed check its failure classes — never a quiet pass.
+
 ## The signaling module
 
 **Textbook parts, an assembly we couldn't find.** Every piece of
