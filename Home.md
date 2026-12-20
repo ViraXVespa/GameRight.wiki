@@ -3,26 +3,39 @@
 **A lightweight structure/harness for agentic project organization.**
 
 GameRight is a portable agent coding harness for game
-development. At its head is a **design-doc system**: a project's
-routes, code map, tunables, tasks, and roadmap live in the
-project itself, in documents both people and agents can read and
-maintain — so what a project knows doesn't evaporate between
-agent sessions. Around that system sit the supporting toolsets:
-short-output lookup, proof and evidence commands, and media and
-image work, all behind one modular CLI (`gameright`, alias
-`gr`) with a generated MCP surface.
+development, built to be token-efficient — a claim this
+project tests in the open, negative results included.
+
+GameRight's centre is one discipline, and its tools are that
+discipline's printings. A session works from a maintained
+index of what the project knows: the index is seeded from the
+project's map — its routes and code map — before any work
+begins, an address the map does not carry refusing the seed
+with each miss named; it changes only through the tool, and
+every change is kept in a delta log, so a refresh re-seeds the
+index and replays the log to rebuild the maintained state;
+and the context packet a session is handed is built from the
+index alone — bodies are bought per entry, at the moment they
+are needed, and the packet is small because the index is
+stingy, not because a budget trims it. The design-doc system
+— routes, code map, roadmap, tunables, kept in the project
+itself — is that discipline's largest surface, and the
+toolsets below are its printings.
+
+Around that centre the tools share the discipline's visible
+half: bounded commands returning summaries instead of dumps,
+each run ending in one RESULT line; refusals that name their
+reason rather than improvise a fallback; and bypasses
+recorded as labelled confessions — a baseline raise carrying
+its reason and issue, a failed check its failure classes —
+never a quiet pass. Their jobs are the ones an agent doing
+much of a game's work needs: lookup, proof and evidence,
+and design documentation.
 
 Every command is defined once, in its toolset; the CLI parser,
 the MCP tool list, and the command catalog are all generated
 from those definitions. Toolsets install one at a time or all
 together, from PyPI.
-
-The tools share one discipline: bounded commands returning
-summaries instead of dumps, each run ending in one
-machine-readable RESULT line; refusals that name their reason
-rather than improvise a fallback; bypasses recorded as labelled
-confessions — a baseline raise carrying its reason and issue, a
-failed check its failure classes — never a quiet pass.
 
 ## The signaling module
 
